@@ -20,8 +20,7 @@ After completing a booking, caregivers can rate and review pet owners based on t
 
 ## Administrator
 
-Administrators are responsible for managing the PawPal platform and maintaining
-a safe and reliable environment for pet owners and caregivers.
+Administrators are responsible for managing the PawPal platform and maintaining a safe and reliable environment for pet owners and caregivers.
 
 Administrators can manage user accounts and review content that has been reported by users. This may include inappropriate reviews, forum posts, comments, messages, or other content that violates the platform’s guidelines. 
 
