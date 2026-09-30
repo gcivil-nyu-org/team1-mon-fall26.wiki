@@ -1,3 +1,7 @@
 Welcome to the team1-mon-fall26 wiki!
 
-[Content](https://github.com/gcivil-nyu-org/team1-mon-fall26/wiki/Content)
+# Content
+
+- [[High Level Analysis]]
+- [[High Level Design]]
+- [[Github Bootstrap]]
