@@ -3,7 +3,7 @@
 # User Personas
 
 ## Pet Owner
-<hr>
+
 Pet owners are users who are looking for caregivers to help care for their pets. They can register on our platform, manage their personal information, and create profiles for their pets. Pet profiles can include information such as the pet’s name, type, age, care needs, feeding instructions, and other important details.
 
 Pet owners can search and browse local pet sitters and walkers based on their preferences, including location, availability, services offered, ratings, and reviews. They can view caregiver profiles and send booking requests for services such as walking, feeding, drop-in visits, and general pet sitting.
