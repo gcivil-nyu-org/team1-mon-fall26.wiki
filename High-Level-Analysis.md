@@ -2,7 +2,7 @@
 
 # User Personas
 
-## <u>Pet Owner</u>
+## Pet Owner
 
 Pet owners are users who are looking for caregivers to help care for their pets. They can register on our platform, manage their personal information, and create profiles for their pets. Pet profiles can include information such as the pet’s name, type, age, care needs, feeding instructions, and other important details.
 
