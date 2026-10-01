@@ -29,9 +29,9 @@ Administrators can also monitor community discussions and help prevent spam, abu
 
 # Epics
 ## Pet Profile Management - Pet Owner
-*As a pet owner, I want to create a profile for each of my pets so that caregivers know who they'll be caring for.
-*As a pet owner, I want to include my pet's name, type, age, and care needs so that caregivers have the information they need.
-*As a pet owner, I want to add feeding instructions to my pet's profile so that caregivers can maintain their normal routine.
+**As a pet owner, I want to create a profile for each of my pets so that caregivers know who they'll be caring for.
+As a pet owner, I want to include my pet's name, type, age, and care needs so that caregivers have the information they need.
+As a pet owner, I want to add feeding instructions to my pet's profile so that caregivers can maintain their normal routine.
 As a pet owner, I want to add medication and special care instructions so that caregivers know how to properly care for my pet.
 As a pet owner, I want to describe my pet's temperament so that caregivers know how to safely and comfortably interact with them.
 As a pet owner, I want to add emergency and veterinary information so that caregivers know what to do if an issue occurs.
