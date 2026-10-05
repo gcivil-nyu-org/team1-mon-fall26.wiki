@@ -1,5 +1,5 @@
 # High-Level Context Diagram
-<img src="https://github.com/user-attachments/assets/fe29085d-dba2-4274-a15d-bc932eb6b968" width="800">
+<img src="https://github.com/user-attachments/assets/fe29085d-dba2-4274-a15d-bc932eb6b968" width="850">
 
 # User Personas
 
@@ -43,7 +43,7 @@ Pet owners can create and manage individual profiles for their pets. These profi
 - As a pet owner, I want to add emergency and veterinary information so that caregivers know what to do if an issue occurs.
 - As a pet owner, I want to update or delete my pet's profile as their needs change so that the information caregivers see stays accurate.
 
-<img width="650" alt="activity-diagram" src="https://github.com/user-attachments/assets/1f8019a6-e70b-4537-ba68-5dbfc0581292" />
+<img width="630" alt="activity-diagram" src="https://github.com/user-attachments/assets/1f8019a6-e70b-4537-ba68-5dbfc0581292" />
 
 ## Finding & Evaluating Caregivers - Pet Owner
 
