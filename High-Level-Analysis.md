@@ -1,5 +1,5 @@
 # High-Level Context Diagram
-<img width="8004" height="8300" alt="pawpal-diagram" src="https://github.com/user-attachments/assets/48764600-12b1-43ef-bfc8-b49100a549dc" />
+<img src="https://github.com/user-attachments/assets/48764600-12b1-43ef-bfc8-b49100a549dc" width="800">
 
 # User Personas
 
