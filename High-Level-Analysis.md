@@ -1,5 +1,5 @@
 # High-Level Context Diagram
-<img src="https://github.com/user-attachments/assets/48764600-12b1-43ef-bfc8-b49100a549dc" width="800">
+<img src="https://github.com/user-attachments/assets/fe29085d-dba2-4274-a15d-bc932eb6b968" width="800">
 
 # User Personas
 
