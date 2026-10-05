@@ -43,7 +43,7 @@ Pet owners can create and manage individual profiles for their pets. These profi
 - As a pet owner, I want to add emergency and veterinary information so that caregivers know what to do if an issue occurs.
 - As a pet owner, I want to update or delete my pet's profile as their needs change so that the information caregivers see stays accurate.
 
-<img width="600" alt="activity-diagram" src="https://github.com/user-attachments/assets/1f8019a6-e70b-4537-ba68-5dbfc0581292" />
+<img width="650" alt="activity-diagram" src="https://github.com/user-attachments/assets/1f8019a6-e70b-4537-ba68-5dbfc0581292" />
 
 ## Finding & Evaluating Caregivers - Pet Owner
 
