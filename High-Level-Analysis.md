@@ -2,7 +2,7 @@
 <img src="https://github.com/user-attachments/assets/fe29085d-dba2-4274-a15d-bc932eb6b968" width="800">
 
 # Pet Profile Management Activity Diagram
-<img width="1224" height="1600" alt="Activity Diagram" src="https://github.com/user-attachments/assets/1758f6be-effb-44a9-9dca-10ad040781b1" />
+<img width="1224" height="1000" alt="Activity Diagram" src="https://github.com/user-attachments/assets/1758f6be-effb-44a9-9dca-10ad040781b1" />
 
 
 # User Personas
