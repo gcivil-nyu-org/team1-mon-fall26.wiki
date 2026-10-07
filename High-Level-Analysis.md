@@ -31,7 +31,7 @@ Administrators can also monitor community discussions and help prevent spam, abu
 # Epics
 # Pet Owner
 
-## Pet Profile Management - Pet Owner
+## Create & Manage Pet Profiles - Pet Owner
 
 Pet owners can create and manage individual profiles for their pets. These profiles provide caregivers with important information about each pet's basic information, routine, temperament, medical needs, and emergency contacts before and during care.
 
@@ -45,7 +45,7 @@ Pet owners can create and manage individual profiles for their pets. These profi
 
 <img width="630" alt="activity-diagram" src="https://github.com/user-attachments/assets/1f8019a6-e70b-4537-ba68-5dbfc0581292" />
 
-## Finding & Evaluating Caregivers - Pet Owner
+## Find & Evaluate Caregivers - Pet Owner
 
 Pet owners can search for caregivers and narrow their results based on factors such as location, services, availability, experience, and pet-care preferences. Caregiver profiles and reviews allow owners to evaluate potential caregivers before arranging care.
 
@@ -55,8 +55,7 @@ Pet owners can search for caregivers and narrow their results based on factors s
 - As a pet owner, I want to view a caregiver's experience and the types of pets they're comfortable with so that I can decide if they're a good fit.
 - As a pet owner, I want to view a caregiver's ratings and reviews so that I can make an informed decision before booking.
 
-
-## Requesting & Managing Bookings - Pet Owner
+## Request & Manage Bookings - Pet Owner
 
 Pet owners can request care from caregivers and provide the details needed for the service. They can also monitor the status of their requests, review upcoming and previous bookings, and manage changes to their care arrangements.
 
@@ -70,7 +69,7 @@ Pet owners can request care from caregivers and provide the details needed for t
 
 # Pet Owner & Caregiver
 
-## Account Registration & Profile Management - Pet Owner & Caregiver
+## Create & Manage Accounts - Pet Owner & Caregiver
 
 Pet owners and caregivers can register for PawPal and manage the basic information associated with their accounts. Both types of users can securely access their accounts, recover forgotten passwords, update their information, and delete their accounts when they no longer wish to use the platform.
 
@@ -95,7 +94,7 @@ Caregivers can use their accounts to access PawPal's caregiver features and crea
 - As a caregiver, I want to update my caregiver profile so that the information owners see remains accurate.
 
 
-## Access to Pet-Friendly Locations - Pet Owner & Caregiver
+## Find Pet-Friendly Locations - Pet Owner & Caregiver
 
 Pet owners and caregivers can access information about nearby pet-friendly locations and dog parks. These resources can help both personas find appropriate places for pets to exercise, socialize, or accompany them while outside the home.
 
