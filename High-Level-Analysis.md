@@ -66,7 +66,6 @@ Pet owners can request care from caregivers and provide the details needed for t
 - As a pet owner, I want to view my upcoming and past bookings so that I can keep track of my pet's care schedule.
 - As a pet owner, I want to cancel a booking if my plans change so that the caregiver is notified in advance.
 
-
 # Pet Owner & Caregiver
 
 ## Create & Manage Accounts - Pet Owner & Caregiver
@@ -93,7 +92,6 @@ Caregivers can use their accounts to access PawPal's caregiver features and crea
 - As a caregiver, I want to specify what skills I possess for specific animals so that owners can determine whether my experience matches their pet's needs.
 - As a caregiver, I want to update my caregiver profile so that the information owners see remains accurate.
 
-
 ## Find Pet-Friendly Locations - Pet Owner & Caregiver
 
 Pet owners and caregivers can access information about nearby pet-friendly locations and dog parks. These resources can help both personas find appropriate places for pets to exercise, socialize, or accompany them while outside the home.
@@ -107,8 +105,7 @@ Caregivers can also use pet-friendly location information when planning activiti
 - As a caregiver, I want access to nearby pet-friendly locations so that I know where I can bring a pet while they are in my care, if permitted by the owner.
 - As a caregiver, I want to know the locations of nearby dog parks so that I can find appropriate places to bring a social dog.
 
-
-## Communication & Care Updates - Pet Owner & Caregiver
+## Communicate & Share Care Updates - Pet Owner & Caregiver
 
 Pet owners and caregivers can communicate before and during a scheduled service. Messaging allows both parties to clarify care instructions, ask questions, share important information, and keep a record of previous conversations related to the pet's care.
 
@@ -124,8 +121,7 @@ Caregivers can use the same communication system to ask questions, clarify instr
 - As a caregiver, I want to send check-in updates so that owners can know how their pet is doing while they are away.
 - As a caregiver, I want to view previous messages with an owner so that I can refer back to information we have discussed.
 
-
-## Building Trust & Reputation - Pet Owner & Caregiver
+## Rate & Review Completed Services - Pet Owner & Caregiver
 
 Pet owners and caregivers can provide feedback after completed care services. Ratings and written reviews help establish trust within PawPal by allowing both parties to learn from previous care experiences before making future arrangements.
 
@@ -141,8 +137,7 @@ Caregivers can build a reputation through feedback from previous owners while al
 - As a caregiver, I want to rate my experience with an owner and their pet after a completed service so that other caregivers can benefit from my experience.
 - As a caregiver, I want to leave written feedback about a completed care experience so that I can provide additional context beyond a rating.
 
-
-## Community Forum Participation - Pet Owner & Caregiver
+## Participate in Community Forum - Pet Owner & Caregiver
 
 Pet owners and caregivers can participate in a shared community forum where PawPal members can exchange recommendations, discuss pet-friendly locations, ask questions, and share useful pet-related information.
 
@@ -156,10 +151,9 @@ Caregivers can also participate in the community forum to find and share informa
 - As a caregiver, I want to browse forum posts so that I can discover pet-friendly places and information that may be useful while providing care.
 - As a caregiver, I want to comment on forum posts so that I can ask questions or contribute to community discussions.
 
-
 # Caregiver
 
-## Availability Management - Caregiver
+## Manage Availability - Caregiver
 
 Caregivers can manage their availability so that pet owners know when they are able to provide services. PawPal can also account for scheduled bookings to help caregivers avoid overlapping care commitments.
 
@@ -168,8 +162,7 @@ Caregivers can manage their availability so that pet owners know when they are a
 - As a caregiver, I want to view my current availability so that I can keep track of the schedule I have provided to owners.
 - As a caregiver, I want my scheduled bookings to be reflected in my availability so that I can avoid conflicting care commitments.
 
-
-## Coordinating Care Requests - Caregiver
+## Review & Manage Care Requests - Caregiver
 
 Caregivers can review incoming requests from pet owners and evaluate the requested service before deciding whether to accept it. Requests provide relevant information about the service and pet so that caregivers can make informed decisions about their commitments.
 
@@ -180,8 +173,7 @@ Caregivers can review incoming requests from pet owners and evaluate the request
 - As a caregiver, I want to decline a care request so that I am not committed to a service I cannot provide.
 - As a caregiver, I want to view my upcoming care commitments so that I can keep track of the services I have agreed to provide.
 
-
-## Finding Pet Care Opportunities - Caregiver
+## Find Pet Care Opportunities - Caregiver
 
 Caregivers can browse available pet-care opportunities posted through PawPal. Search and filtering options allow caregivers to identify opportunities that match their location, services, experience, and the types of pets they are comfortable caring for.
 
@@ -191,7 +183,6 @@ Caregivers can browse available pet-care opportunities posted through PawPal. Se
 - As a caregiver, I want to filter opportunities by pet type so that I can find animals I am comfortable and experienced caring for.
 - As a caregiver, I want to view the details of a care opportunity so that I can understand the pet's needs, requested service, date, and other relevant information before expressing interest.
 - As a caregiver, I want to express interest in an available care opportunity so that the pet owner can consider me as a potential caregiver.
-
 
 ## Preparing for Pet Care - Caregiver
 
@@ -203,10 +194,9 @@ Before providing care, caregivers can review the pet's profile and important car
 - As a caregiver, I want to view information about a pet's temperament so that I know how to safely and comfortably interact with them.
 - As a caregiver, I want to access emergency and veterinary information so that I know what to do if an issue occurs while the pet is in my care.
 
-
 # Administrator
 
-## User Account Management - Administrator
+## Manage User Accounts - Administrator
 
 Administrators can manage pet owner and caregiver accounts across PawPal. Access to relevant account information allows administrators to investigate issues and take appropriate action when users violate platform guidelines.
 
@@ -215,7 +205,6 @@ Administrators can manage pet owner and caregiver accounts across PawPal. Access
 - As an administrator, I want to view a user's profile, pet profiles, and booking history so that I have the context I need before taking action on their account.
 - As an administrator, I want to temporarily restrict or reinstate a user's account so that I can limit access while reviewing a possible violation.
 - As an administrator, I want to remove an account so that users who seriously or repeatedly violate PawPal guidelines no longer have access to the platform.
-
 
 ## Reviewing Reported Content - Administrator
 
@@ -227,7 +216,6 @@ Administrators can review content that has been reported by PawPal users. Report
 - As an administrator, I want to remove content that violates the guidelines so that other users are not exposed to it.
 - As an administrator, I want to dismiss a report when the content does not violate the guidelines so that appropriate content stays on the platform.
 
-
 ## Moderating Reviews & Community Forum - Administrator
 
 Administrators can moderate reviews, posts, and comments to help maintain a useful and trustworthy PawPal community. Moderation tools allow administrators to address spam, abusive content, inappropriate reviews, and repeated misuse of community features.
@@ -238,7 +226,6 @@ Administrators can moderate reviews, posts, and comments to help maintain a usef
 - As an administrator, I want to remove spam or abusive forum posts so that the forum stays useful for sharing pet-friendly places.
 - As an administrator, I want to restrict a user from posting in the forum without suspending their whole account so that forum issues don't affect their bookings.
 - As an administrator, I want to pin helpful posts so that commonly asked questions and useful information are easy to find.
-
 
 ## Platform Content & Resources - Administrator
 
