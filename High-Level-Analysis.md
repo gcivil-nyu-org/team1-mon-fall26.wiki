@@ -126,7 +126,7 @@ Pet owners and caregivers can provide feedback after completed care services. Ra
 
 - As a pet owner, I want to rate and review a caregiver after a completed service so that I can share feedback based on my experience.
 - As a pet owner, I want to leave written feedback about a completed care experience so that I can provide additional context beyond a rating.
-- As a pet owner, I want to view a caregiver's ratings and reviews so that I can see feedback from other owners before booking.
+- As a pet owner, I want to view a caregiver’s ratings and reviews so that I can make an informed decision before booking.
 - As a pet owner, I want caregivers to be able to rate and review me and my pet so that other caregivers know what to expect.
 
 Caregivers can build a reputation through feedback from previous owners while also sharing information about their experiences with owners and pets.
