@@ -88,8 +88,7 @@ Caregivers can use their accounts to access PawPal's caregiver features and crea
 - As a caregiver, I want to create a caregiver profile so that pet owners can learn more about me before requesting my services.
 - As a caregiver, I want to list my previous pet-care experience so that owners can understand my level of experience.
 - As a caregiver, I want to list the types of services I provide so that owners know what they can request from me.
-- As a caregiver, I want to specify which types of pets I am comfortable caring for so that I receive requests that are appropriate for me.
-- As a caregiver, I want to specify what skills I possess for specific animals so that owners can determine whether my experience matches their pet's needs.
+- As a caregiver, I want to specify the types of pets I can care for and my relevant skills so that owners can determine whether I am a good fit for their pet.
 - As a caregiver, I want to update my caregiver profile so that the information owners see remains accurate.
 
 ## Find Pet-Friendly Locations - Pet Owner & Caregiver
@@ -98,7 +97,7 @@ Pet owners and caregivers can access information about nearby pet-friendly locat
 
 - As a pet owner, I want access to nearby pet-friendly locations so that I know where I can take my pet.
 - As a pet owner, I want to know the locations of nearby dog parks so that I can find places for my pet to socialize.
-- As a pet owner, I want this information pulled from reliable external datasets so that it stays accurate and current.
+- As a pet owner, I want pet-friendly location information to be accurate and current so that I can rely on it when planning activities with a pet.
 
 Caregivers can also use pet-friendly location information when planning activities for pets in their care, provided that the activity is permitted by the pet owner.
 
@@ -111,14 +110,14 @@ Pet owners and caregivers can communicate before and during a scheduled service.
 
 - As a pet owner, I want to message a caregiver before a service begins so that I can clarify care instructions or other details.
 - As a pet owner, I want to communicate with a caregiver during a service so that I can ask questions or share important updates.
-- As a pet owner, I want to receive check-in updates from the caregiver so that I know how my pet is doing while I'm away.
+- As a pet owner, I want to receive check-in updates from the caregiver so that I know how my pet is doing while I’m away.
 - As a pet owner, I want to view previous messages with a caregiver so that I can refer back to information we've discussed.
 
 Caregivers can use the same communication system to ask questions, clarify instructions, and provide updates to pet owners throughout the care experience.
 
 - As a caregiver, I want to message an owner before a service begins so that we can clarify care instructions or other important details.
 - As a caregiver, I want to communicate with an owner during a service so that I can ask questions or inform them of anything important.
-- As a caregiver, I want to send check-in updates so that owners can know how their pet is doing while they are away.
+- As a caregiver, I want to send check-in updates during a service so that the pet owner knows how their pet is doing.
 - As a caregiver, I want to view previous messages with an owner so that I can refer back to information we have discussed.
 
 ## Rate & Review Completed Services - Pet Owner & Caregiver
@@ -133,8 +132,8 @@ Pet owners and caregivers can provide feedback after completed care services. Ra
 Caregivers can build a reputation through feedback from previous owners while also sharing information about their experiences with owners and pets.
 
 - As a caregiver, I want owners to be able to rate and review my services so that I can build a reputation based on my previous care experiences.
-- As a caregiver, I want to view the ratings and reviews on my profile so that I can see feedback from previous owners.
-- As a caregiver, I want to rate my experience with an owner and their pet after a completed service so that other caregivers can benefit from my experience.
+- As a caregiver, I want to view ratings and reviews on my profile so that I can see feedback from previous owners.
+- As a caregiver, I want to rate and review my experience with an owner and their pet so that other caregivers know what to expect.
 - As a caregiver, I want to leave written feedback about a completed care experience so that I can provide additional context beyond a rating.
 
 ## Participate in Community Forum - Pet Owner & Caregiver
