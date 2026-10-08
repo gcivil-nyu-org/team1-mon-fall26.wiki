@@ -1,8 +1,6 @@
 # High-Level Context Diagram
 <img src="https://github.com/user-attachments/assets/5f47b99e-9269-4c68-a1ce-925f7b6b39b7" width="830">
 
-
-
 # User Personas
 
 ## Pet Owner
@@ -164,7 +162,7 @@ Caregivers can manage their availability so that pet owners know when they are a
 - As a caregiver, I want to view my current availability so that I can keep track of the schedule I have provided to owners.
 - As a caregiver, I want my scheduled bookings to be reflected in my availability so that I can avoid conflicting care commitments.
 
-## Review & Manage Care Requests - Caregiver
+## Coordinate Care Requests - Caregiver
 
 Caregivers can review incoming requests from pet owners and evaluate the requested service before deciding whether to accept it. Requests provide relevant information about the service and pet so that caregivers can make informed decisions about their commitments.
 
@@ -186,7 +184,7 @@ Caregivers can browse available pet-care opportunities posted through PawPal. Se
 - As a caregiver, I want to view the details of a care opportunity so that I can understand the pet's needs, requested service, date, and other relevant information before expressing interest.
 - As a caregiver, I want to express interest in an available care opportunity so that the pet owner can consider me as a potential caregiver.
 
-## Preparing for Pet Care - Caregiver
+## Prepare for Pet Care - Caregiver
 
 Before providing care, caregivers can review the pet's profile and important care instructions supplied by the owner. This gives caregivers access to information about feeding, medication, temperament, special needs, and emergency contacts.
 
@@ -208,7 +206,7 @@ Administrators can manage pet owner and caregiver accounts across PawPal. Access
 - As an administrator, I want to temporarily restrict or reinstate a user's account so that I can limit access while reviewing a possible violation.
 - As an administrator, I want to remove an account so that users who seriously or repeatedly violate PawPal guidelines no longer have access to the platform.
 
-## Reviewing Reported Content - Administrator
+## Review Reported Content - Administrator
 
 Administrators can review content that has been reported by PawPal users. Reports provide administrators with the information needed to investigate potential violations and determine whether content should remain on the platform.
 
@@ -218,7 +216,7 @@ Administrators can review content that has been reported by PawPal users. Report
 - As an administrator, I want to remove content that violates the guidelines so that other users are not exposed to it.
 - As an administrator, I want to dismiss a report when the content does not violate the guidelines so that appropriate content stays on the platform.
 
-## Moderating Reviews & Community Forum - Administrator
+## Moderate Reviews & Community Forum - Administrator
 
 Administrators can moderate reviews, posts, and comments to help maintain a useful and trustworthy PawPal community. Moderation tools allow administrators to address spam, abusive content, inappropriate reviews, and repeated misuse of community features.
 
@@ -229,7 +227,7 @@ Administrators can moderate reviews, posts, and comments to help maintain a usef
 - As an administrator, I want to restrict a user from posting in the forum without suspending their whole account so that forum issues don't affect their bookings.
 - As an administrator, I want to pin helpful posts so that commonly asked questions and useful information are easy to find.
 
-## Platform Content & Resources - Administrator
+## Manage Platform Content & Resources - Administrator
 
 Administrators can manage platform-wide content and resources to keep PawPal's information accurate and consistent. This includes community guidelines, available service and pet types, pet-friendly location information, and platform announcements.
 
