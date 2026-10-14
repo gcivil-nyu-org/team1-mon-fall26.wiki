@@ -1,7 +1,8 @@
 
 ### Sequence Diagram
 
-<img width="800" src="https://github.com/user-attachments/assets/4ef4fb5a-ac44-4a5d-a42e-bdf589d7619a">
+
+<img width="800" src="https://github.com/user-attachments/assets/4a9df58a-b701-443a-9f5a-a809d755434a">
 
 
 ### Activity Diagram
