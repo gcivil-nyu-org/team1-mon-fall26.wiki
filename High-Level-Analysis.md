@@ -11,6 +11,8 @@ Pet owners can search and browse local pet sitters and walkers based on their pr
 
 Pet owners can also communicate with caregivers through the platform to discuss their pet’s needs and booking details. After a service is completed, owners can rate and review the caregiver based on their experience. They can also participate in the community forum to share and discover information about pet-friendly places. Owners can report inappropriate posts, comments, reviews, or messages for administrator review.
 
+Pet owners can also post public care opportunities for caregivers to discover and express interest in. They can review interested caregivers and manage their listings as their care needs change. Pet owners can report inappropriate content or concerning interactions to administrators for review.
+
 ### Report Content - Pet Owner & Caregiver
 
 Pet owners and caregivers can report inappropriate content, including forum posts, comments, reviews, and messages. Reports include a reason and may include additional details, allowing administrators to review potential violations of PawPal guidelines.
@@ -24,6 +26,8 @@ Caregivers are users who provide pet care services to pet owners. They can regis
 Caregivers can receive booking requests from pet owners and review details such as the requested service, date, time, and pet information. They can accept or decline requests based on their availability and mark bookings as completed after providing care. They can also browse public care opportunities and express interest in those that match their preferences. Caregivers can also communicate directly with pet owners to ask questions, confirm care instructions, or provide updates about the pet.
 
 After completing a booking, caregivers can rate and review pet owners based on their experience. They can also participate in the community forum and share recommendations or information about pet-friendly places, and report inappropriate content for administrator review.
+
+Caregivers can browse public care opportunities posted by pet owners and express interest in those that match their services and availability. They can also mark completed bookings after providing care and report inappropriate content or concerning interactions through the platform.
 
 ## Administrator
 
@@ -72,6 +76,7 @@ Pet owners can request care from caregivers and provide the details needed for t
 - As a pet owner, I want to view my upcoming and past bookings so that I can keep track of my pet's care schedule.
 - As a pet owner, I want to cancel a booking if my plans change so that the caregiver is notified in advance.
 
+
 ## Post & Manage Care Opportunities - Pet Owner
 
 Pet owners can post public care opportunities when they need assistance with their pets. These postings allow caregivers to discover available opportunities and express interest. Owners can review interested caregivers, manage their postings, and proceed with booking a suitable caregiver.
@@ -80,6 +85,7 @@ Pet owners can post public care opportunities when they need assistance with the
 - As a pet owner, I want to view my posted care opportunities so that I can keep track of my open requests.
 - As a pet owner, I want to view caregivers who express interest in my care opportunities so that I can decide who to book.
 - As a pet owner, I want to update or close a posted care opportunity so that caregivers see accurate information about my care needs.
+
 
 # Pet Owner & Caregiver
 
@@ -164,6 +170,18 @@ Caregivers can also participate in the community forum to find and share informa
 - As a caregiver, I want to post in the community forum so that I can share useful pet-care information and recommendations.
 - As a caregiver, I want to browse forum posts so that I can discover pet-friendly places and information that may be useful while providing care.
 - As a caregiver, I want to comment on forum posts so that I can ask questions or contribute to community discussions.
+
+## Report Content - Pet Owner & Caregiver
+
+Pet owners and caregivers can report inappropriate or concerning content they encounter on PawPal. Reports allow users to identify potential violations of community guidelines and bring them to the attention of administrators for review.
+
+- As a pet owner, I want to report inappropriate reviews, forum posts, or comments so that administrators can review content that may violate platform guidelines.
+- As a pet owner, I want to report concerning messages from another user so that administrators can investigate inappropriate communication.
+
+Caregivers can also report content or interactions that may violate PawPal's guidelines.
+
+- As a caregiver, I want to report inappropriate reviews, forum posts, or comments so that administrators can review potentially harmful content.
+- As a caregiver, I want to report concerning messages from another user so that administrators can investigate inappropriate communication.
 
 # Caregiver
 
