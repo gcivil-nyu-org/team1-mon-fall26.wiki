@@ -13,12 +13,6 @@ Pet owners can also communicate with caregivers through the platform to discuss 
 
 Pet owners can also post public care opportunities for caregivers to discover and express interest in. They can review interested caregivers and manage their listings as their care needs change. Pet owners can report inappropriate content or concerning interactions to administrators for review.
 
-### Report Content - Pet Owner & Caregiver
-
-Pet owners and caregivers can report inappropriate content, including forum posts, comments, reviews, and messages. Reports include a reason and may include additional details, allowing administrators to review potential violations of PawPal guidelines.
-
-- As a pet owner or caregiver, I want to report inappropriate content so that administrators can review potential violations of PawPal guidelines.
-
 # Caregiver
 
 Caregivers are users who provide pet care services to pet owners. They can register on our platform, create a caregiver profile, and provide information about their experience, availability, service area, and the types of services they offer.
