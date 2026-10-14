@@ -171,6 +171,7 @@ Caregivers can review incoming requests from pet owners and evaluate the request
 - As a caregiver, I want to accept care requests so that the owner knows I have agreed to provide the service.
 - As a caregiver, I want to decline a care request so that I am not committed to a service I cannot provide.
 - As a caregiver, I want to view my upcoming care commitments so that I can keep track of the services I have agreed to provide.
+- As a caregiver, I want to mark an accepted booking as completed after providing care so that the pet owner knows the service has been fulfilled.
 
 ## Find Pet Care Opportunities - Caregiver
 
