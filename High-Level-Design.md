@@ -5,7 +5,8 @@
 
 ### Deployment Diagram
 > **Note:** This deployment diagram uses a hypothetical tech stack. Final technology choices may change as development of the PawPal platform progresses.
-<img width="800" src="https://github.com/user-attachments/assets/86c0fa33-9b93-4f61-a53e-17e8b3c75ca2">
+<img width="800" src="https://github.com/user-attachments/assets/4b172d6e-8d46-47c2-aac5-1bca4e512eb2">
+
 
 ### Activity Diagram
 
