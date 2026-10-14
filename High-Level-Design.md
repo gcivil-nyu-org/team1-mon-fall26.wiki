@@ -9,8 +9,7 @@
 <img width="800" src="https://github.com/user-attachments/assets/ac7eab79-00c4-404f-ba4b-0441aa733080">
 
 ### Activity Diagram
-
-<img width="600" src="https://github.com/user-attachments/assets/f0a2d5ee-18bb-4e83-a58c-462b87c03acd">
+<img width="800" src="https://github.com/user-attachments/assets/7969b7e0-2aa5-4c27-9dc4-62f8d1b076f4">
 
 ### Use of UML
 
