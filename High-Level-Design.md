@@ -1,3 +1,4 @@
+## Request & Manage Bookings
 
 ### Sequence Diagram
 
