@@ -1,5 +1,3 @@
-High Level Design
-
 ## Use of UML
 
 **Our decision:** We chose to use UML for the High Level Design of the **Request & Manage Bookings** epic, but only the diagram types that helped us design and build this epic.
