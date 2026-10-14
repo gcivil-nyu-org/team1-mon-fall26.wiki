@@ -1,8 +1,9 @@
 
-##Sequence Diagram
+###Sequence Diagram
 
 <img width="800" src="https://github.com/user-attachments/assets/4ef4fb5a-ac44-4a5d-a42e-bdf589d7619a">
-## Use of UML
+
+### Use of UML
 
 **Our decision:** We chose to use UML for the High Level Design of the **Request & Manage Bookings** epic, but only the diagram types that helped us design and build this epic.
 
