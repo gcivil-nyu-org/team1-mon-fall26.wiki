@@ -1,5 +1,6 @@
 
 ##Sequence Diagram
+
 <img width="800" src="https://github.com/user-attachments/assets/4ef4fb5a-ac44-4a5d-a42e-bdf589d7619a">
 ## Use of UML
 
