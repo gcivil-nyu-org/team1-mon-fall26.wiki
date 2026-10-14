@@ -3,6 +3,9 @@
 
 <img width="800" src="https://github.com/user-attachments/assets/4ef4fb5a-ac44-4a5d-a42e-bdf589d7619a">
 
+### Activity Diagram
+
+<img width="600" src="https://github.com/user-attachments/assets/f0a2d5ee-18bb-4e83-a58c-462b87c03acd">
 
 ### Use of UML
 
