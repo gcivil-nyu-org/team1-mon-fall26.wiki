@@ -1,7 +1,8 @@
 
 ### Sequence Diagram
 
-<img width="800" src="https://github.com/user-attachments/assets/4a9df58a-b701-443a-9f5a-a809d755434a">
+<img width="800" src="https://github.com/user-attachments/assets/bdf510e5-4b42-4be8-a4f5-9536963797c3">
+
 
 ### Deployment Diagram
 > **Note:** This deployment diagram uses a hypothetical tech stack. Final technology choices may change as development of the PawPal platform progresses.
