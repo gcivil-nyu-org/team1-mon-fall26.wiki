@@ -4,7 +4,7 @@
 <img width="800" src="https://github.com/user-attachments/assets/4a9df58a-b701-443a-9f5a-a809d755434a">
 
 ### Deployment Diagram
--This is a deployment diagram with a hypothetical tech stack. Final versions through development of the PawPal platform are subject to change.
+
 <img width="800" src="https://github.com/user-attachments/assets/86c0fa33-9b93-4f61-a53e-17e8b3c75ca2">
 
 
