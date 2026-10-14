@@ -1,8 +1,10 @@
 
 ### Sequence Diagram
 
-
 <img width="800" src="https://github.com/user-attachments/assets/4a9df58a-b701-443a-9f5a-a809d755434a">
+
+### Deployment Diagram
+<img width="600" src="https://github.com/user-attachments/assets/86c0fa33-9b93-4f61-a53e-17e8b3c75ca2">
 
 
 ### Activity Diagram
