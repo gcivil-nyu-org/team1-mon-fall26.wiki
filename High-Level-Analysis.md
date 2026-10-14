@@ -13,7 +13,7 @@ Pet owners can also communicate with caregivers through the platform to discuss 
 
 Pet owners can also post public care opportunities for caregivers to discover and express interest in. They can review interested caregivers and manage their listings as their care needs change. Pet owners can report inappropriate content or concerning interactions to administrators for review.
 
-# Caregiver
+## Caregiver
 
 Caregivers are users who provide pet care services to pet owners. They can register on our platform, create a caregiver profile, and provide information about their experience, availability, service area, and the types of services they offer.
 
@@ -70,7 +70,6 @@ Pet owners can request care from caregivers and provide the details needed for t
 - As a pet owner, I want to view my upcoming and past bookings so that I can keep track of my pet's care schedule.
 - As a pet owner, I want to cancel a booking if my plans change so that the caregiver is notified in advance.
 
-
 ## Post & Manage Care Opportunities - Pet Owner
 
 Pet owners can post public care opportunities when they need assistance with their pets. These postings allow caregivers to discover available opportunities and express interest. Owners can review interested caregivers, manage their postings, and proceed with booking a suitable caregiver.
@@ -79,7 +78,6 @@ Pet owners can post public care opportunities when they need assistance with the
 - As a pet owner, I want to view my posted care opportunities so that I can keep track of my open requests.
 - As a pet owner, I want to view caregivers who express interest in my care opportunities so that I can decide who to book.
 - As a pet owner, I want to update or close a posted care opportunity so that caregivers see accurate information about my care needs.
-
 
 # Pet Owner & Caregiver
 
