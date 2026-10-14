@@ -11,7 +11,7 @@
 ### UML Diagrams We Used
 | Diagram | Why we used it |
 |---|---|
-| **Activity diagram** | Shows the full booking flow and its decisions (valid request, accept or decline, cancel allowed). Swimlanes show what the Pet Owner, the PawPal system, and the Caregiver each do. |
+| **Activity diagram** | Shows the full booking flow and its decision points (request valid?, accept request?, plans changed?, cancel allowed?). Swimlanes show what the Pet Owner, the PawPal system, and the Caregiver each do, and which steps set the booking status to Pending, Accepted, Declined, or Canceled. |
 | **Sequence diagram** | Shows the messages between the booking page, booking service, and database when a booking is submitted, viewed, or canceled. This guides how we build our pages, server logic, and database operations. |
 | **Deployment diagram** | Shows where each part of PawPal runs and how the parts connect, including the external data source for pet-friendly locations. |
 
@@ -19,7 +19,7 @@
 | Diagram | Why we did not use it |
 |---|---|
 | **Class diagram** | Our data model is still changing as we refine user stories. We will add one once our models are stable. |
-| **State machine diagram** | A booking has only five statuses (Pending, Accepted, Declined, Canceled, Completed). Our user stories and activity diagram already describe how a booking moves between them. |
+| **State machine diagram** | A booking has only five statuses (Pending, Accepted, Declined, Canceled, Completed). Our activity diagram shows how a booking becomes Pending, Accepted, Declined, or Canceled, and our user stories define that an Accepted booking becomes Completed after its scheduled date. This was simple enough not to need a separate diagram. |
 | **Use case diagram** | Our High Level Context Diagram on the *High Level Analysis* page already shows each user role and the epics they use. |
 
 Using only the diagrams that added real value kept our design clear and useful without slowing the team down.
