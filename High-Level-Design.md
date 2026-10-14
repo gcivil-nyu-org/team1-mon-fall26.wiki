@@ -12,7 +12,7 @@
 ### Activity Diagram
 <img width="800" src="https://github.com/user-attachments/assets/7969b7e0-2aa5-4c27-9dc4-62f8d1b076f4">
 
-### Use of UML
+## Use of UML
 
 **Our decision:** We chose to use UML for the High Level Design of the **Request & Manage Bookings** epic, but only the diagram types that helped us design and build this epic.
 
