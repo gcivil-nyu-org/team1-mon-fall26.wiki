@@ -7,17 +7,23 @@
 
 Pet owners are users who are looking for caregivers to help care for their pets. They can register on our platform, manage their personal information, and create profiles for their pets. Pet profiles can include information such as the pet’s name, type, age, care needs, feeding instructions, and other important details.
 
-Pet owners can search and browse local pet sitters and walkers based on their preferences, including location, availability, services offered, ratings, and reviews. They can view caregiver profiles and send booking requests for services such as walking, feeding, drop-in visits, and general pet sitting.
+Pet owners can search and browse local pet sitters and walkers based on their preferences, including location, availability, services offered, ratings, and reviews. They can view caregiver profiles and send booking requests for services such as walking, feeding, drop-in visits, and general pet sitting. Owners can also post public care opportunities, review interested caregivers, and choose a caregiver to proceed with booking.
 
-Pet owners can also communicate with caregivers through the platform to discuss their pet’s needs and booking details. After a service is completed, owners can rate and review the caregiver based on their experience. They can also participate in the community forum to share and discover information about pet-friendly places.
+Pet owners can also communicate with caregivers through the platform to discuss their pet’s needs and booking details. After a service is completed, owners can rate and review the caregiver based on their experience. They can also participate in the community forum to share and discover information about pet-friendly places. Owners can report inappropriate posts, comments, reviews, or messages for administrator review.
 
-## Caregiver
+### Report Content - Pet Owner & Caregiver
+
+Pet owners and caregivers can report inappropriate content, including forum posts, comments, reviews, and messages. Reports include a reason and may include additional details, allowing administrators to review potential violations of PawPal guidelines.
+
+- As a pet owner or caregiver, I want to report inappropriate content so that administrators can review potential violations of PawPal guidelines.
+
+# Caregiver
 
 Caregivers are users who provide pet care services to pet owners. They can register on our platform, create a caregiver profile, and provide information about their experience, availability, service area, and the types of services they offer.
 
-Caregivers can receive booking requests from pet owners and review details such as the requested service, date, time, and pet information. They can accept or decline requests based on their availability. Caregivers can also communicate directly with pet owners to ask questions, confirm care instructions, or provide updates about the pet.
+Caregivers can receive booking requests from pet owners and review details such as the requested service, date, time, and pet information. They can accept or decline requests based on their availability and mark bookings as completed after providing care. They can also browse public care opportunities and express interest in those that match their preferences. Caregivers can also communicate directly with pet owners to ask questions, confirm care instructions, or provide updates about the pet.
 
-After completing a booking, caregivers can rate and review pet owners based on their experience. They can also participate in the community forum and share recommendations or information about pet-friendly places.
+After completing a booking, caregivers can rate and review pet owners based on their experience. They can also participate in the community forum and share recommendations or information about pet-friendly places, and report inappropriate content for administrator review.
 
 ## Administrator
 
@@ -57,14 +63,23 @@ Pet owners can search for caregivers and narrow their results based on factors s
 
 ## Request & Manage Bookings - Pet Owner
 
-Pet owners can request care from caregivers and provide the details needed for the service. They can also monitor the status of their requests, review upcoming and previous bookings, and manage changes to their care arrangements.
+Pet owners can request care from caregivers and provide the details needed for the service. They can also monitor requests through Pending, Accepted, Declined, Canceled, and Completed statuses, review upcoming and previous bookings, and manage changes to their care arrangements. Completed bookings remain in booking history and can be distinguished from canceled or declined bookings.
 
 - As a pet owner, I want to send a booking request to a caregiver so that I can arrange care for my pet.
 - As a pet owner, I want to specify the service, date, and time I need so that the caregiver understands what I'm requesting.
 - As a pet owner, I want to attach my pet's profile to a booking request so that the caregiver has the information they need.
-- As a pet owner, I want to view the status of my booking requests so that I know whether they've been accepted or declined.
+- As a pet owner, I want to view the status of my bookings so that I can track whether they are pending, accepted, declined, canceled, or completed.
 - As a pet owner, I want to view my upcoming and past bookings so that I can keep track of my pet's care schedule.
 - As a pet owner, I want to cancel a booking if my plans change so that the caregiver is notified in advance.
+
+## Post & Manage Care Opportunities - Pet Owner
+
+Pet owners can post public care opportunities when they need assistance with their pets. These postings allow caregivers to discover available opportunities and express interest. Owners can review interested caregivers, manage their postings, and proceed with booking a suitable caregiver.
+
+- As a pet owner, I want to post a public care opportunity so that interested caregivers can find and offer to provide care for my pet.
+- As a pet owner, I want to view my posted care opportunities so that I can keep track of my open requests.
+- As a pet owner, I want to view caregivers who express interest in my care opportunities so that I can decide who to book.
+- As a pet owner, I want to update or close a posted care opportunity so that caregivers see accurate information about my care needs.
 
 # Pet Owner & Caregiver
 
@@ -154,7 +169,7 @@ Caregivers can also participate in the community forum to find and share informa
 
 ## Manage Availability - Caregiver
 
-Caregivers can manage their availability so that pet owners know when they are able to provide services. PawPal can also account for scheduled bookings to help caregivers avoid overlapping care commitments.
+Caregivers can manage their availability so that pet owners know when they are able to provide services. PawPal can also account for scheduled bookings to help caregivers avoid overlapping care commitments. Completed bookings remain recorded as past commitments and do not automatically reopen previously reserved time slots.
 
 - As a caregiver, I want to set my availability so that owners know when I am available to provide care.
 - As a caregiver, I want to update my availability when my schedule changes so that I do not receive requests for times when I am unavailable.
@@ -163,7 +178,7 @@ Caregivers can manage their availability so that pet owners know when they are a
 
 ## Coordinate Care Requests - Caregiver
 
-Caregivers can review incoming requests from pet owners and evaluate the requested service before deciding whether to accept it. Requests provide relevant information about the service and pet so that caregivers can make informed decisions about their commitments.
+Caregivers can review incoming requests from pet owners and evaluate the requested service before deciding whether to accept it. Requests provide relevant information about the service and pet so that caregivers can make informed decisions about their commitments. After providing care, caregivers can mark accepted bookings as Completed, making them available in booking history rather than upcoming commitments.
 
 - As a caregiver, I want to view incoming care requests so that I can decide whether I am able to provide the requested service.
 - As a caregiver, I want to see the type, date, and details of a requested service so that I can determine whether the request works for me.
@@ -175,7 +190,7 @@ Caregivers can review incoming requests from pet owners and evaluate the request
 
 ## Find Pet Care Opportunities - Caregiver
 
-Caregivers can browse available pet-care opportunities posted through PawPal. Search and filtering options allow caregivers to identify opportunities that match their location, services, experience, and the types of pets they are comfortable caring for.
+Caregivers can browse public pet-care opportunities posted by pet owners through PawPal. Search and filtering options allow caregivers to identify opportunities that match their location, services, experience, and the types of pets they are comfortable caring for.
 
 - As a caregiver, I want to browse available pet-care jobs so that I can find opportunities to provide care.
 - As a caregiver, I want to search for care opportunities based on location so that I can find jobs that are practical for me to take.
@@ -208,7 +223,7 @@ Administrators can manage pet owner and caregiver accounts across PawPal. Access
 
 ## Review Reported Content - Administrator
 
-Administrators can review content that has been reported by PawPal users. Reports provide administrators with the information needed to investigate potential violations and determine whether content should remain on the platform.
+Administrators can review content that has been reported by PawPal users. Reports submitted by pet owners and caregivers include the reported content and a reason for reporting. They provide administrators with the information needed to investigate potential violations and determine whether content should remain on the platform.
 
 - As an administrator, I want to be notified when a user reports content so that I can address problems promptly.
 - As an administrator, I want to view all open reports and the reasons given so that I can understand and prioritize what needs review.
