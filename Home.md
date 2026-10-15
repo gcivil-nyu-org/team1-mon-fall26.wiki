@@ -1,4 +1,4 @@
-Welcome to the pawpal wiki!
+Welcome to the pawpal wiki! 🐾
 
 ## Content
 
