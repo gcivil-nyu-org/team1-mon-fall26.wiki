@@ -4,4 +4,3 @@ Welcome to the PawPal wiki! 🐾
 
 ### [[High Level Analysis]]
 ### [[High Level Design]]
-### [[Github Bootstrap]]
